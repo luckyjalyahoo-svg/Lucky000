@@ -1,0 +1,6 @@
+{
+  "name": "ClairMed",
+  "description": "Self-contained AI-powered medical symptom and health data analysis workspace with two-column risk and recommendation breakdown, offline support, history log, likes, and pinned results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
